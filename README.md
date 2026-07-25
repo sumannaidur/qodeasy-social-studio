@@ -1,20 +1,55 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Qodeasy Social Studio
 
-# Run and deploy your AI Studio app
+Qodeasy Social Studio is a comprehensive social media marketing and campaign management platform. It allows users to manage brand kits, social accounts, campaigns, and monitor activities.
 
-This contains everything you need to run your app locally.
+## Tech Stack
 
-View your app in AI Studio: https://ai.studio/apps/bd6a7d23-0e41-48c6-9535-a784f83b058e
+- **Frontend**: React 19, Vite, Tailwind CSS, Motion (Framer Motion), Lucide React
+- **Backend**: Express, Node.js (via tsx/esbuild)
+- **AI Integration**: `@google/genai`
 
-## Run Locally
+## Getting Started
 
-**Prerequisites:**  Node.js
+### Prerequisites
 
+- Node.js (v18+)
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Installation
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/sumannaidur/qodeasy-social-studio.git
+   cd qodeasy-social-studio
+   ```
+
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+### Environment Setup
+
+Create a `.env` file based on the provided `.env.example`. Make sure you set the required keys like `GEMINI_API_KEY` for AI features:
+```bash
+cp .env.example .env
+```
+
+### Running Locally
+
+To start the development server (which spins up both the Express backend and the Vite frontend):
+```bash
+npm run dev
+```
+The app will be available at `http://localhost:3000` (or whatever port Vite maps to).
+
+### Build & Production
+
+To build the project for production:
+```bash
+npm run build
+```
+
+To run the production build locally:
+```bash
+npm run start
+```
