@@ -1,0 +1,6 @@
+{
+  "name": "Qodeasy Social Studio",
+  "description": "AI-Powered Social Media Asset Generation, Governance, Editing, and Publishing Platform",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
